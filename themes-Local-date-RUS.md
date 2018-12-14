@@ -12,8 +12,7 @@
 11: "ноября"
 12: "декабря"
 
-### Replace <time ... </time> in files:
-content.html, single.html and summary.html .
+### Replace <time ... </time> in files content.html, single.html and summary.html:
 <time class="post-date" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" | safeHTML }}">
 {{ .Date.Day }} {{ index $.Site.Data.mois (printf "%d" .Date.Month) }} {{ .Date.Year }} {{ "г." }}
 </time>
