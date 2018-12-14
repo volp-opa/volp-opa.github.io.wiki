@@ -1,4 +1,4 @@
-### Replace time in files:
+### Replace <time ... </time> in files:
 content.html, single.html and summary.html .
 
 <time class="post-date" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" | safeHTML }}">
